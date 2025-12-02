@@ -1,0 +1,12 @@
+# Core
+gradio>=4.44.0
+requests>=2.32.3
+beautifulsoup4>=4.12.3
+pypdf>=5.0.1
+tiktoken>=0.7.0
+numpy>=1.26.0
+python-dotenv>=1.0.0
+
+# Optional acceleration (the app has fallbacks if these are missing)
+faiss-cpu>=1.8.0
+sentence-transformers>=3.1.1
